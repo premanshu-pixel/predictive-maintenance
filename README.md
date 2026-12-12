@@ -2,15 +2,25 @@
 
 ### Machine Learning-Based Machine Failure Prediction and Health Monitoring
 
-An intelligent machine maintenance system that uses Machine Learning to predict equipment failure risk, identify unusual sensor patterns, and provide maintenance recommendations based on machine sensor readings.
+An intelligent machine maintenance application that uses Machine Learning to predict equipment failure risk, detect unusual sensor patterns, monitor machine health, and generate maintenance recommendations.
+
+---
+
+## 🎓 Internship Details
+
+- **Organization:** CODTECH IT Solutions
+- **Intern ID:** CIS662
+- **Project:** Intelligent Predictive Maintenance System
+
+---
 
 ## 🚀 Project Overview
 
 Unexpected machine failures can cause production delays, equipment damage, and increased maintenance costs.
 
-This project uses the AI4I 2020 Predictive Maintenance Dataset to develop machine learning models that estimate machine failure probability using sensor measurements.
+This project uses the **AI4I 2020 Predictive Maintenance Dataset** to develop machine learning models that predict machine failure using sensor measurements.
 
-It also includes an interactive Streamlit dashboard for machine health monitoring, prediction history, anomaly detection, and PDF maintenance reports.
+The system includes an interactive Streamlit dashboard that allows users to monitor machine health, estimate failure probability, identify unusual sensor patterns, view prediction history, and generate PDF maintenance reports.
 
 ## ✨ Key Features
 
@@ -20,11 +30,16 @@ It also includes an interactive Streamlit dashboard for machine health monitorin
 - Anomaly detection using Isolation Forest.
 - Model explainability using SHAP.
 - Interactive Streamlit dashboard.
-- Machine prediction history and CSV export.
+- Machine prediction history using SQLite.
+- CSV export of prediction records.
 - Downloadable PDF maintenance reports.
 - Rule-based maintenance recommendations.
+- Machine health status visualization.
+- Failure probability analysis.
 
 ## 🧠 Machine Learning Models
+
+Three machine learning algorithms were evaluated.
 
 | Model | Accuracy | Precision | Recall | F1 Score |
 |---|---:|---:|---:|---:|
@@ -32,117 +47,43 @@ It also includes an interactive Streamlit dashboard for machine health monitorin
 | Random Forest | 96.23% | 40.65% | 79.75% | 53.85% |
 | XGBoost | **96.26%** | **41.25%** | **83.54%** | **55.23%** |
 
-XGBoost achieved the best F1 score among the evaluated models.
+### Additional Evaluation Metrics
 
-**Additional evaluation:**
 - ROC-AUC: 97.70%
 - PR-AUC: 73.36%
 
-Because machine failures are relatively rare, precision, recall, F1 score, and PR-AUC are considered alongside accuracy.
+**Best Performing Model: XGBoost**
 
-## 📊 Dashboard Features
+XGBoost achieved the highest accuracy and F1 score among the evaluated models.
 
-- Failure probability and risk classification.
-- Machine sensor measurement visualization.
-- Anomaly detection status.
-- Maintenance recommendations.
-- Prediction history with trend visualization.
-- CSV export of prediction history.
-- PDF report generation.
+## 📊 Dataset Information
 
-## 🛠️ Technologies Used
+**Dataset:** AI4I 2020 Predictive Maintenance Dataset
 
-- **Programming:** Python
-- **Data Analysis:** Pandas, NumPy
-- **Visualization:** Matplotlib, Seaborn, Plotly
-- **Machine Learning:** Scikit-learn, XGBoost, Imbalanced-learn
-- **Model Explainability:** SHAP
-- **Dashboard:** Streamlit
-- **PDF Reports:** ReportLab
-- **Model Persistence:** Joblib
-- **Development:** VS Code, Git, GitHub
+The dataset contains machine operating measurements and failure-related information.
 
-## 📁 Project Structure
+### Important Features
 
-```text
-predictive-maintenance/
-│
-├── dataset/
-│   ├── ai4i2020.csv
-│   ├── ai4i2020_cleaned.csv
-│   └── processed/
-│
-├── notebooks/
-├── src/
-├── dashboard/
-│   └── app.py
-├── models/
-├── reports/
-│   └── figures/
-│
-├── requirements.txt
-├── .gitignore
-└── README.md
-```
-
-## ⚙️ Installation and Setup
-
-### 1. Clone the repository
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd predictive-maintenance
-```
-
-### 2. Create a virtual environment
-
-```bash
-python -m venv venv
-```
-
-### 3. Activate the environment
-
-**Windows:**
-
-```bash
-venv\Scripts\activate
-```
-
-### 4. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 5. Run the dashboard
-
-```bash
-streamlit run dashboard/app.py
-```
-
-The dashboard will open in your browser.
-
-## 📈 Dataset
-
-This project uses the **AI4I 2020 Predictive Maintenance Dataset**.
-
-The dataset contains machine sensor readings, including:
-
-- Air temperature
-- Process temperature
-- Rotational speed
+- Air Temperature
+- Process Temperature
+- Rotational Speed
 - Torque
-- Tool wear
-- Machine failure labels
+- Tool Wear
+- Machine Failure
 
-Dataset source: UCI Machine Learning Repository – AI4I 2020 Predictive Maintenance Dataset.
+The sensor measurements are used as input features for predicting machine failure.
 
-## ⚠️ Important Notes
+## 🏗️ Project Workflow
 
-- The dataset is synthetic and does not represent live industrial sensor streams.
-- Predictions are based on manually entered sensor readings.
-- Anomaly detection identifies unusual sensor patterns, which do not necessarily indicate machine failure.
-- Maintenance recommendations use demonstration rules and should not replace professional industrial inspection.
-- The model estimates failure probability; it does not predict exact remaining useful life.
-
-## Future Improvements
+1. Dataset collection and loading.
+2. Data preprocessing and cleaning.
+3. Exploratory Data Analysis.
+4. Feature selection and preparation.
+5. Training Logistic Regression.
+6. Training Random Forest.
+7. Training XGBoost.
+8. Model evaluation and comparison.
+9. Anomaly detection using Isolation Forest.
+10. Model explainability using SHAP.
+11. Streamlit dashboard development.
+12
