@@ -4,7 +4,6 @@
 
 An intelligent machine maintenance application that uses Machine Learning to predict equipment failure risk, detect unusual sensor patterns, monitor machine health, and generate maintenance recommendations.
 
----
 
 ## 🎓 Internship Details
 
@@ -12,7 +11,7 @@ An intelligent machine maintenance application that uses Machine Learning to pre
 - **Intern ID:** CIS662
 - **Project:** Intelligent Predictive Maintenance System
 
----
+
 
 ## 🚀 Project Overview
 
@@ -42,7 +41,6 @@ The system includes an interactive Streamlit dashboard that allows users to moni
 Three machine learning algorithms were evaluated.
 
 | Model | Accuracy | Precision | Recall | F1 Score |
-|---|---:|---:|---:|---:|
 | Logistic Regression | 82.00% | 12.02% | 87.34% | 21.13% |
 | Random Forest | 96.23% | 40.65% | 79.75% | 53.85% |
 | XGBoost | **96.26%** | **41.25%** | **83.54%** | **55.23%** |
@@ -86,4 +84,4 @@ The sensor measurements are used as input features for predicting machine failur
 9. Anomaly detection using Isolation Forest.
 10. Model explainability using SHAP.
 11. Streamlit dashboard development.
-12
+
